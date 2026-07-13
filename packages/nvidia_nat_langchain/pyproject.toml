@@ -22,7 +22,7 @@ dependencies = [
   # Keep sorted!!!
   "nvidia-nat~=1.4",
   "langchain-aws~=0.2.31",
-  "langchain-core~=0.3.75",
+  "langchain-core~=0.3.85",
   "langchain-litellm~=0.2.3",
   "langchain-milvus~=0.2.1",
   "langchain-nvidia-ai-endpoints~=0.3.17",
